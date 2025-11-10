@@ -55,24 +55,6 @@ h1, h2 {
     margin: 0.8rem 0;
 }
 
-/* CTA Button */
-.cta-btn {
-    display: inline-block;
-    margin-top: 1.5rem;
-    background: #b574c9;
-    color: #fff;
-    padding: 0.8rem 2rem;
-    border-radius: 30px;
-    font-weight: bold;
-    text-decoration: none;
-    transition: 0.3s;
-}
-
-.cta-btn:hover {
-    background: #6b1885;
-    transform: scale(1.05);
-}
-
 /* Animación de fade in */
 @keyframes fadeInUp {
     0% { opacity: 0; transform: translateY(20px); }
@@ -244,6 +226,13 @@ h1, h2 {
 #despedida {
     text-align: center;
     padding: 3rem 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ee5bee, #4b086c);
+    color: #fff;
+    position: relative;
+    overflow: hidden;
 }
 
 /* FOOTER */
@@ -329,14 +318,20 @@ h1, h2 {
 
 /* Mensaje final */
 .footer-message {
+    width: 75%;
+    margin: auto;
+    margin-top: auto;
     text-align: center;
     margin-top: 1.5rem;
-    font-weight: bold;
     font-size: 1.1rem;
+    color: #4f4747;
 }
 
 /* Responsive */
 @media (max-width: 768px) {
+    .hero-container {
+        width: 85%;
+    }
     .footer-container {
         flex-direction: column;
         align-items: center;
