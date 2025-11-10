@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi intención es conocerte</title>
+
+    <!-- Fuentes elegantes -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- CSS principal -->
+    <link rel="stylesheet" href="src/css/style.css">
+
+    <!-- FontAwesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+    <!-- AOS Animations CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HERO / Introducción poética -->
+    <section id="hero">
+        <div class="hero-container" data-aos="fade-up">
+            <h1>Hola Dianelys,</h1>
+            <p>Hay alguien que vive cerca de ti, que no puede dejar de pensar en tu sonrisa, en la danza de tus días y la música de tu vida. Soy el chico tímido, pero decidido a dejarte un mensaje que quizás algún día nos acerque.</p>
+            <p>Un pequeño guiño: compartimos algo en común… ambos amamos a los animales.</p>
+            <a href="https://wa.me/5352009088?text=Gracias!" target="_blank" class="cta-btn">Envíame un mensaje</a>
+        </div>
+    
+        <!-- Iconos animados -->
+        <div class="hero-icons">
+            <span class="icon">🌸</span>
+            <span class="icon">🌷</span>
+            <span class="icon">💐</span>
+            <span class="icon">🐶</span>
+            <span class="icon">🎵</span>
+        </div>
+
+        <a href="#poema" class="scroll-down">
+            <i class="fas fa-chevron-down"></i>
+        </a>        
+    </section>
+    
+
+    <!-- POEMA en 4 idiomas -->
+    <section id="poema" class="container">
+        <h2 data-aos="fade-up">Un pequeño poema para ti</h2>
+
+        <!-- Primera estrofa: Español -->
+        <div class="poem" data-aos="fade-up">
+            <p>Sueño con conocerte, con descubrir tus mundos,</p>
+            <p>y que cada risa tuya ilumine mis segundos.</p>
+            <p>Que los días nos regalen conversaciones sinceras,</p>
+            <p>y juntos construyamos historias verdaderas.</p>
+        </div>
+    
+        <!-- Segunda estrofa: Inglés 
+         
+        Que tus pasos bailen entre mis pensamientos,
+        y tus palabras lleguen suaves como el viento.
+        Que el tiempo nos regale momentos sin medida,
+        y cada encuentro deje huella en mi vida.
+        -->
+        <div class="poem" data-aos="fade-up">
+            <p>May your steps dance within my thoughts,</p>
+            <p>and your words arrive gentle as the breeze.</p>
+            <p>May time grant us moments without measure,</p>
+            <p>and every encounter leave a mark I’ll always treasure.</p>
+        </div>
+    
+        <!-- Tercera estrofa: Francés 
+
+        Que nuestros sueños se entrelacen bajo cielos infinitos,
+        y en tu mirada encuentre mi corazón sus ritos.
+        Que la risa resuene suavemente en nuestros días,
+        y la calidez nos guíe por la vida con alegrías.
+        -->
+        <div class="poem" data-aos="fade-up">
+            <p>Que nos rêves s’entrelacent sous des cieux infinis,</p>
+            <p>et dans ton regard, mon cœur trouve ses éblouis.</p>
+            <p>Que le rire résonne doucement dans nos journées,</p>
+            <p>et que la chaleur nous guide dans la vie avec sérénité.</p>
+        </div>
+    
+        <!-- Cuarta estrofa: Chino 
+        
+        Quiero apostar en grande y soñar sin medida,
+        encontrar una estrella que ilumine mi vida.
+        Despertar emocionado con tu imagen presente,
+        la mujer más increíble que habita mi mente.
+        -->
+        <div class="poem" data-aos="fade-up">
+            <p>我想大胆追求，无尽梦想，</p>
+            <p>寻找一颗照亮我心愿的星辰。</p>
+            <p>醒来时怀抱你影像的感动，</p>
+            <p>那位最美的女子，驻留我梦中。</p>
+        </div>
+    </section>
+    
+    <!-- SECCIÓN INTERACTIVA / BOTONES -->
+    <section id="interactivo">
+        <div class="container" data-aos="fade-up">
+            <h2>Quisiera conocerte un poco más…</h2>
+            
+            <form id="form-contact" action="https://formspree.io/f/mvgdpeon" method="POST">
+
+                <!-- Hobbies -->
+                <div class="question">
+                    <p>🎨 ¿Cuáles son tus hobbies favoritos?</p>
+                    <label><input type="checkbox" name="hobbies[]" value="Bailar"><span>Bailar</span></label>
+                    <label><input type="checkbox" name="hobbies[]" value="Leer"><span>Leer</span></label>
+                    <label><input type="checkbox" name="hobbies[]" value="Pintura"><span>Pintura / Dibujo</span></label>
+                    <label><input type="checkbox" name="hobbies[]" value="Fotografia"><span>Fotografía</span></label>
+                    <label><input type="checkbox" name="hobbies[]" value="Deportes"><span>Deportes / Ejercicio</span></label>
+                    <label><input type="checkbox" name="hobbies[]" value="Viajar"><span>Viajar</span></label>
+                    <label><input type="checkbox" name="hobbies[]" value="Musica"><span>Música / Tocar instrumentos</span></label>
+                    <label><input type="checkbox" name="hobbies[]" value="Cocina"><span>Cocina / Repostería</span></label>
+                    <label><input type="checkbox" name="hobbies[]" value="Videojuegos"><span>Videojuegos</span></label>
+                    <label><input type="checkbox" name="hobbies[]" value="Jardineria"><span>Jardinería</span></label>
+                    <label><input type="checkbox" name="hobbies[]" value="Escribir"><span>Escribir / Poesía</span></label>
+                    <label><input type="checkbox" name="hobbies[]" value="CineSeries"><span>Cine / Series</span></label>
+                </div>
+                
+                <!-- Música -->
+                <div class="question">
+                    <p>🎵 ¿Cuál es tu género de música favorito?</p>
+                    <label><input type="checkbox" name="musica[]" value="Pop"><span>Pop</span></label>
+                    <label><input type="checkbox" name="musica[]" value="Rock"><span>Rock</span></label>
+                    <label><input type="checkbox" name="musica[]" value="Clásica"><span>Clásica</span></label>
+                    <label><input type="checkbox" name="musica[]" value="Jazz"><span>Jazz</span></label>
+                    <label><input type="checkbox" name="musica[]" value="Blues"><span>Blues</span></label>
+                    <label><input type="checkbox" name="musica[]" value="Hip Hop"><span>Hip Hop / Rap</span></label>
+                    <label><input type="checkbox" name="musica[]" value="Electronica"><span>Electrónica / EDM</span></label>
+                    <label><input type="checkbox" name="musica[]" value="Indie"><span>Indie / Alternativa</span></label>
+                    <label><input type="checkbox" name="musica[]" value="R&B"><span>R&B / Soul</span></label>
+                    <label><input type="checkbox" name="musica[]" value="Reggae"><span>Reggae</span></label>
+                    <label><input type="checkbox" name="musica[]" value="Latina"><span>Música Latina</span></label>
+                    <label><input type="checkbox" name="musica[]" value="K-Pop"><span>K-Pop / J-Pop</span></label>
+                    <label><input type="checkbox" name="musica[]" value="Country"><span>Country</span></label>
+                    <label><input type="checkbox" name="musica[]" value="Folk"><span>Folk</span></label>
+                    <label><input type="checkbox" name="musica[]" value="Metal"><span>Metal / Heavy</span></label>
+                </div>
+            
+                <!-- Comida -->
+                <div class="question">
+                    <p>🍽 ¿Cuál es tu comida favorita?</p>
+                    <label><input type="checkbox" name="comida[]" value="Italiana"><span>Italiana (pasta, pizza)</span></label>
+                    <label><input type="checkbox" name="comida[]" value="Mexicana"><span>Mexicana (tacos, enchiladas)</span></label>
+                    <label><input type="checkbox" name="comida[]" value="Japonesa"><span>Japonesa (sushi, ramen)</span></label>
+                    <label><input type="checkbox" name="comida[]" value="China"><span>China</span></label>
+                    <label><input type="checkbox" name="comida[]" value="India"><span>India (curry, naan)</span></label>
+                    <label><input type="checkbox" name="comida[]" value="Francesa"><span>Francesa</span></label>
+                    <label><input type="checkbox" name="comida[]" value="Española"><span>Española (paella, tapas)</span></label>
+                    <label><input type="checkbox" name="comida[]" value="Americana"><span>Americana (hamburguesas, hot-dogs)</span></label>
+                    <label><input type="checkbox" name="comida[]" value="Mediterranea"><span>Mediterránea (hummus, falafel)</span></label>
+                    <label><input type="checkbox" name="comida[]" value="Mariscos"><span>Mariscos</span></label>
+                    <label><input type="checkbox" name="comida[]" value="Vegetariana"><span>Vegetariana / Vegana</span></label>
+                    <label><input type="checkbox" name="comida[]" value="Postres"><span>Postres (pasteles, helados, chocolate)</span></label>
+                    <label><input type="checkbox" name="comida[]" value="Snacks"><span>Snacks / Comida rápida</span></label>
+                    <label><input type="checkbox" name="comida[]" value="BBQ"><span>BBQ / Parrilla</span></label>
+                </div>
+
+                <!-- Géneros de cine o series -->
+                <div class="question">
+                    <p>🎬 ¿Cuáles son tus géneros de cine / serie favoritos?</p>
+                    <label><input type="checkbox" name="cine[]" value="Accion"><span>Acción / Aventura</span></label>
+                    <label><input type="checkbox" name="cine[]" value="Comedia"><span>Comedia</span></label>
+                    <label><input type="checkbox" name="cine[]" value="Drama"><span>Drama</span></label>
+                    <label><input type="checkbox" name="cine[]" value="CienciaFiccion"><span>Ciencia Ficción</span></label>
+                    <label><input type="checkbox" name="cine[]" value="Fantasia"><span>Fantasía</span></label>
+                    <label><input type="checkbox" name="cine[]" value="Romance"><span>Romance</span></label>
+                    <label><input type="checkbox" name="cine[]" value="Thriller"><span>Thriller / Suspenso</span></label>
+                    <label><input type="checkbox" name="cine[]" value="Terror"><span>Terror / Horror</span></label>
+                    <label><input type="checkbox" name="cine[]" value="Animacion"><span>Animación</span></label>
+                    <label><input type="checkbox" name="cine[]" value="Documental"><span>Documental</span></label>
+                    <label><input type="checkbox" name="cine[]" value="Musical"><span>Musical</span></label>
+                    <label><input type="checkbox" name="cine[]" value="Historico"><span>Histórico</span></label>
+                </div>                
+            
+                <!-- Estación -->
+                <div class="question">
+                    <p>🌸 ¿Cuál es tu estación del año favorita?</p>
+                    <label>
+                        <input type="checkbox" name="estacion[]" value="Primavera">
+                        <span>Primavera</span>
+                    </label>
+                    <label>
+                        <input type="checkbox" name="estacion[]" value="Verano">
+                        <span>Verano</span>
+                    </label>
+                    <label>
+                        <input type="checkbox" name="estacion[]" value="Otoño">
+                        <span>Otoño</span>
+                    </label>
+                    <label>
+                        <input type="checkbox" name="estacion[]" value="Invierno">
+                        <span>Invierno</span>
+                    </label>
+                </div>
+            
+                <div class="submit-section">
+                    <button type="submit">Enviar respuesta</button>
+                </div>
+            </form>            
+            
+        </div>
+    </section>
+    
+    <!-- DESPEDIDA -->
+    <section id="despedida">
+        <div class="container" data-aos="fade-up">
+            <h2>Hasta pronto, Diane</h2>
+            <p>
+                Si en realidad te gustó y/o sorprendió esta pequeña sorpresa. <br>
+                💜 puedes simplemente regalarme una leve sonrisa, <br>
+                eso me alegrará el día y el resto de la semana.
+            </p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <!-- Columna izquierda: Imagen -->
+            <div class="footer-column left">
+                <img src="./assets/img/profile.jpg" alt="tu admirador" class="footer-img">
+            </div>
+    
+            <!-- Columna central: Frases -->
+            <div class="footer-column center">
+                <h3>Frases interesantes:</h3>
+                <blockquote>"El amor no se mira, se siente." <br>
+                    <span>– Pablo Neruda</span>
+                </blockquote>
+                <blockquote>"Donde hay amor hay vida." <br>
+                    <span>– Mahatma Gandhi</span>
+                </blockquote>
+            </div>
+    
+            <!-- Columna derecha: Contacto y redes -->
+            <div class="footer-column right">
+                <h3>Contacto:</h3>
+                <p><a href="tel:+5352009088">📞 +53 5200 9088</a></p>
+                <p><a href="mailto:luiso.byt@gmail.com">✉ luiso.byt@gmail.com</a></p>
+                <p>
+                    <a href="https://www.facebook.com/luisalberto.quintanazerquera.3" target="_blank">
+                        <i class="fab fa-facebook"></i> Facebook
+                    </a> |
+                    <a href="https://www.instagram.com/luiso.quintana/" target="_blank">
+                        <i class="fab fa-instagram"></i> Instagram
+                    </a> |
+                    <a href="https://wa.me/5352009088" target="_blank">
+                        <i class="fab fa-whatsapp"></i> WhatsApp
+                    </a>
+            
+                </p>
+            </div>
+        </div>
+    
+        <!-- Mensaje final -->
+        <div class="footer-message">
+            <p>Con cariño, el chico que busca siempre intercambiar miradas. 💜</p>
+        </div>
+    </footer> 
+    
+    <!-- JS principal -->
+    <script src="src/js/main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+    </script>
+</body>
+</html>
